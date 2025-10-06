@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact IRONEDGE or join our newsletter for product drops and collaborations.">
+    <title>Join Us | IRONEDGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="./" class="logo" aria-label="IRONEDGE home">IRONEDGE</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="lookbook.html" class="nav-link">Lookbook</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active cta">Join Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero page-hero--contact">
+            <div class="container">
+                <h1 class="page-title">Join Us</h1>
+                <p class="lead">Get product drops, limited runs, and collab news.</p>
+            </div>
+        </section>
+
+        <section class="section section-contact">
+            <div class="container">
+                <form class="card form" id="join-form" novalidate>
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="John Steel" required>
+                        <span class="error" id="err-name" aria-live="polite"></span>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@ironmail.com" required>
+                        <span class="error" id="err-email" aria-live="polite"></span>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message (optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Let's collaborate..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="button button-primary metallic-shine">Submit</button>
+                        <p class="form-success" id="form-success" role="status" aria-live="polite" hidden>Thank you—you're on the list.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">IRONEDGE</div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="about.html" class="footer-link">About</a>
+                <a href="shop.html" class="footer-link">Shop</a>
+                <a href="lookbook.html" class="footer-link">Lookbook</a>
+                <a href="contact.html" class="footer-link">Join Us</a>
+            </nav>
+            <p class="copyright">© <span id="year"></span> IRONEDGE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
